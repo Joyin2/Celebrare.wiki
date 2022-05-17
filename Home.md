@@ -1,1 +1,1 @@
-Welcome to the Celebrare wiki!````````<iframe width="972" height="547" src="https://www.youtube.com/embed/AfCyzIbpLN4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>````````
+Welcome to the Celebrare wiki!
